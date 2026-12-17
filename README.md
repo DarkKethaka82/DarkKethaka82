@@ -1,31 +1,38 @@
-# Hi, I'm DarkKethaka82
+# Damith Kethaka
 
-I build websites, small tools, and business workflows with AI assistance. My work includes maintaining a cPanel-hosted website, documenting a temporary PHP security mitigation, and implementing Microsoft 365 automations.
+**Head of IT Programs · Institute of Leadership and Technology, Colombo**
+Looking for roles in **DevOps · Cloud Security · IT Management**
 
-I'm developing my engineering fundamentals through practical work, with a growing focus on hosting operations, troubleshooting, and reliable automation.
+I run IT for a training institute: the website and hosting, Microsoft 365 automation, and the security decisions behind both. I focus on systems that are secure by design, automated and documented well enough for someone else to run them.
 
-## Selected work
+## Featured project
 
-| Project | What you can inspect |
-| --- | --- |
-| [Hosting operations case study](https://github.com/DarkKethaka82/hosting-operations-case-study) | A sanitized account of a real website change: temporary PHP request blocking, before/after checks, rollback planning, and provider escalation. |
-| [Token Monitor showcase](https://github.com/DarkKethaka82/token-monitor-showcase) | A Node.js usage dashboard with a fictional-data demo, a log parser, tests, and explicit data-handling boundaries. |
+### 🔒 [ILT Secure Website](https://github.com/DarkKethaka82/ilt-secure-website)
+A secure-by-design website and DevSecOps pipeline for ILT.
+STRIDE threat model · strict CSP and security headers · hardened serverless enquiry API · gitleaks + Semgrep + CodeQL + OWASP ZAP on every push · SHA-pinned, least-privilege CI · Cloudflare WAF, DNSSEC and SPF/DKIM/DMARC · NIST-based incident runbook
 
-**[Try the Token Monitor demo](https://darkkethaka82.github.io/token-monitor-showcase/)** — all displayed usage is fictional.
+## More work
 
-## Other practical experience
+| Project | What it shows |
+|---|---|
+| [Hosting operations case study](https://github.com/DarkKethaka82/hosting-operations-case-study) | Containing an outdated PHP runtime on cPanel hosting: scoped `.htaccess` block, before/after verification, rollback and provider escalation |
+| [Token Monitor](https://github.com/DarkKethaka82/token-monitor-showcase) · [demo](https://darkkethaka82.github.io/token-monitor-showcase/) | Node.js dashboard with a log parser, tests and explicit data-handling boundaries |
 
-Private work projects include student onboarding and attendance workflows, staff leave approvals, an IT equipment register, and website maintenance. These use Microsoft Forms, Power Automate, SharePoint Lists, Excel, and Outlook in different combinations. Public summaries omit organisational records and access details.
+## What I run at ILT (private repositories)
 
-## How I work with AI
+Microsoft 365 automation built with Forms, Power Automate, SharePoint and Excel:
+- student onboarding with a Finance approval stage
+- staff leave approvals
+- attendance tracking
+- IT equipment register with an acceptable-use policy
+- monthly invoice generation
 
-I use AI to help translate requirements into code, troubleshoot problems, and prepare documentation. I review the changes and use tests and observed results to assess them. The public projects identify what was implemented, what was verified, and what remains uncertain. They are examples of AI-assisted work, rather than claims of independent authorship of every line.
+Designed with least-privilege access, audit trails and data minimisation. Organisational records are never published.
 
-## Currently learning
+## Toolbox
 
-- Linux commands, processes, permissions, and logs
-- DNS, HTTP/HTTPS, and TLS troubleshooting
-- Hosting administration and backup recovery
-- JavaScript testing and explaining the code I maintain
+`Cloudflare` `GitHub Actions` `OWASP ZAP` `Semgrep` `CodeQL` `gitleaks` `Node.js` `JavaScript` `HTML/CSS` `Microsoft 365` `Power Automate` `SharePoint` `cPanel` `DNS / TLS / email authentication`
 
-I'm interested in junior technical opportunities where I can contribute practical problem-solving skills and develop deeper systems knowledge.
+## How I work
+
+I design systems and build them with AI coding assistants. I review every change, verify it with tests and scans, and document what is proven and what isn't.
