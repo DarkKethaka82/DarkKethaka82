@@ -5,6 +5,27 @@ Looking for roles in **DevOps · Cloud Security · IT Management**
 
 I run IT for a training institute: the website and hosting, Microsoft 365 automation, and the security decisions behind both. I focus on systems that are secure by design, automated and documented well enough for someone else to run them.
 
+## Professional experience
+
+- **Institute of Leadership and Technology | August 2025–present**
+  Coordinate IT operations, digital technology programmes, technical documentation, and quality assurance. Teach applied AI, cybersecurity, programming, and information systems, including practical labs and assessment activities.
+
+- **Technical Project Manager & Corporate Strategist — Supreme Global Holdings | 2014–2020**
+  Coordinated technical workstreams involving satellite networking, geospatial data, and information systems. Connected engineering requirements with implementation planning, stakeholder coordination, documentation, and project risk.
+
+- **Lead – Digital Innovations — Stretchline | 2022–2023**
+  Connected operational process-improvement requirements with digital solutions and implementation planning.
+
+- **Technology and business lecturer — selected appointments | 2023–2025**
+  Delivered programming, software development, IT, business, and introductory AI teaching at Java Institute, ANC, and ApexEd.
+
+- **Process Specialist / Network Administration Responsibilities — HSBC Data Processing Lanka | 2005–2007**
+  Supported UK and US banking processes and undertook network administration responsibilities in an international services environment.
+
+## Education
+
+BEng (Hons) in Electronics & Telecommunications · MBA in Finance · Diploma in Java Programming · Certificate in Python
+
 ## Featured project
 
 ### 🔒 [ILT Secure Website](https://github.com/DarkKethaka82/ilt-secure-website)
